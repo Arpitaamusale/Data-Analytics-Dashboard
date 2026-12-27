@@ -1,21 +1,21 @@
-# 📊 InsightFlow – Data Analytics Dashboard
+# InsightFlow – Data Analytics Dashboard
 
 **InsightFlow** is a web-based Data Analytics Dashboard developed using React.js that helps users upload, analyze, filter, and visualize datasets through interactive charts and meaningful statistics.
 
 The main objective of this project is to simplify data analysis by converting raw CSV and Excel data into easy-to-understand visual insights.
 
-## 🚀 Features
+## Features
 
-- **Dataset Upload:** Upload CSV, XLS and XLSX files.
-- **Interactive Dashboard:** View important statistics through KPI cards.
-- **Data Visualization:** Display data using line charts, bar charts and doughnut charts.
-- **Data Filtering:** Filter records by region and category.
-- **Search Functionality:** Search for specific records in the dataset.
-- **Quick Insights:** Automatically identify top-performing product categories.
-- **Report Export:** Download filtered datasets and analytical summaries in CSV format.
-- **Responsive Design:** Access the dashboard across different screen sizes.
+**Dataset Upload:** Upload CSV, XLS and XLSX files.
+**Interactive Dashboard:** View important statistics through KPI cards.
+**Data Visualization:** Display data using line charts, bar charts and doughnut charts.
+**Data Filtering:** Filter records by region and category.
+**Search Functionality:** Search for specific records in the dataset.
+**Quick Insights:** Automatically identify top-performing product categories.
+**Report Export:** Download filtered datasets and analytical summaries in CSV format.
+**Responsive Design:** Access the dashboard across different screen sizes.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -28,7 +28,7 @@ The main objective of this project is to simplify data analysis by converting ra
 | PapaParse | CSV file processing |
 | SheetJS (XLSX) | Excel file processing |
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 data-analytics-dashboard/
@@ -44,7 +44,7 @@ data-analytics-dashboard/
 └── README.md
 ```
 
-## ⚙️ Installation and Setup
+## Installation and Setup
 
 **1. Clone the repository**
 
@@ -76,7 +76,7 @@ npm run dev
 http://localhost:5173
 ```
 
-## 📈 Dashboard Analytics
+## Dashboard Analytics
 
 The dashboard provides the following key performance indicators:
 
@@ -91,11 +91,11 @@ It also provides:
 - Region-wise sales comparison.
 - Automatic insights based on uploaded data.
 
-## 🎯 Project Objective
+## Project Objective
 
 The objective of InsightFlow is to create a simple and interactive platform that helps users understand their data, identify trends, compare performance and make informed decisions through data visualization.
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 - Backend integration using Node.js and Express.js.
 - Database integration using MongoDB.
@@ -105,7 +105,7 @@ The objective of InsightFlow is to create a simple and interactive platform that
 - AI-powered data insights.
 - PDF report generation.
 
-## 👩‍💻 Developed By
+## Developed By
 
 **Arpita Musale**
 
@@ -115,4 +115,4 @@ Project: InsightFlow – Data Analytics Dashboard
 
 ---
 
-⭐ If you find this project interesting, feel free to explore and contribute!
+If you find this project interesting, feel free to explore and contribute!
